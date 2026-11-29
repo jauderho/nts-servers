@@ -343,6 +343,13 @@ servers:
   owner: simontretter
   notes: "IPv4 and IPv6"
   vm: true
+  
+- hostname: '[ntp.gnpk.zip](https://gnpk.zip/ntp)'
+  stratum: 2
+  location: Germany
+  owner: Gavin Phratsachack
+  notes: "Dusseldorf, IPv4 and IPv6"
+  vm: true
 
 - hostname: '[www.jabber-germany.de](https://www.jabber-germany.de)'
   stratum: 2
