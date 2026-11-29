@@ -708,7 +708,7 @@ servers:
   stratum: 2
   location: US
   owner: Jeff Geerling
-  notes: St. Louis, IPv4 only
+  notes: St. Louis, IPv4 and IPv6
   vm: true
 
 - hostname: '[time.globalentry.systems](https://time.globalentry.systems)'
