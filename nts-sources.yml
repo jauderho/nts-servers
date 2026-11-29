@@ -696,7 +696,7 @@ servers:
   stratum: 1
   location: US
   owner: QuickOK
-  notes: GNSS (Meinberg), IPv4
+  notes: GNSS (Meinberg), IPv4 and IPv6
   vm: false
 
 - hostname: '[stratum1.time.cifelli.xyz](https://stratum1.time.cifelli.xyz)'
