@@ -20,6 +20,13 @@ servers:
   notes: Anycast
   vm: false
 
+- hostname: '[time.corvaglianetworks.com](https://time.corvaglianetworks.com)'
+  stratum: 2
+  location: All
+  owner: '[Corvaglia Networks](https://corvaglianetworks.com)'
+  notes: Anycast, IPv4 and IPv6
+  vm: true
+
 - hostname: 1.ntp.ubuntu.com
   stratum: 2
   location: Distro
