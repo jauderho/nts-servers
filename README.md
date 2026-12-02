@@ -51,9 +51,9 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |brazil.time.system76.com|2|Brazil|System76||
 |time.bolha.one|1|Brazil|[Bolhinha](https://info.bolha.one/servicos/ntp/)||
 ||
-|[time1.mbix.ca](https://time1.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 and IPv6|
-|[time2.mbix.ca](https://time2.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 and IPv6|
-|[time3.mbix.ca](https://time3.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 and IPv6|
+|[time1.mbix.ca](https://time1.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
+|[time2.mbix.ca](https://time2.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
+|[time3.mbix.ca](https://time3.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
 |[time.web-clock.ca](https://time.web-clock.ca)|1|Canada|Community||
 ||
 |ntp.neu.edu.cn|1|China|[Northeastern University](https://www.neu.edu.cn)||
@@ -62,31 +62,31 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[nts1.ntp.hr](http://www.ntp.hr)|1|Croatia|UNIZG FER REMLAB|[rem.fer.hr](https://rem.fer.hr)|
 |[nts2.ntp.hr](http://www.ntp.hr)|1|Croatia|UNIZG FER REMLAB|[rem.fer.hr](https://rem.fer.hr)|
 ||
-|[time.cincura.net](https://time.cincura.net)|1|Czech Republic|Jiří Činčura|IPv4 and IPv6|
+|[time.cincura.net](https://time.cincura.net)|1|Czech Republic|Jiří Činčura|IPv4 & IPv6|
 ||
 |ntp.miuku.net|2|Finland|miuku.net||
 ||
 |[ntp.obspm.fr](https://syrte.obspm.fr/spip/fr/services/ref-temps/article/diffusion-de-l-heure-par-internet-ntp-network-time-protocol.html)|2|France|Paris Observatory||
 |paris.time.system76.com|2|France|System76||
-|ntp-0-gps-hq.rdem-systems.com|1|France|[RDEM Systems](https://www.rdem-systems.com)|GPS, IPv6 only (IPv4 via ntp-0-hq.rdem-systems.com)|
-|ntp-0-gnss-hq.rdem-systems.com|1|France|[RDEM Systems](https://www.rdem-systems.com)|GNSS (Galileo, GLONASS), IPv6 only (IPv4 via ntp-0-hq.rdem-systems.com)|
+|ntp-0-gps-hq.rdem-systems.com|1|France|[RDEM Systems](https://www.rdem-systems.com)|GPS, IPv6 (IPv4 via ntp-0-hq.rdem-systems.com)|
+|ntp-0-gnss-hq.rdem-systems.com|1|France|[RDEM Systems](https://www.rdem-systems.com)|GNSS (Galileo, GLONASS), IPv6 (IPv4 via ntp-0-hq.rdem-systems.com)|
 ||
 |ntp3.fau.de|1|Germany|FAU||
-|ntp3.ipv6.fau.de|1|Germany|FAU|IPv6 only|
-|ntp7.rdem-systems.com|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 and IPv6|
-|ntp13.rdem-systems.com|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 and IPv6|
+|ntp3.ipv6.fau.de|1|Germany|FAU|IPv6|
+|ntp7.rdem-systems.com|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 & IPv6|
+|ntp13.rdem-systems.com|2|Germany|[RDEM Systems](https://www.rdem-systems.com)|Frankfurt area, IPv4 & IPv6|
 |ptbtime1.ptb.de|1|Germany|PTB||
 |ptbtime2.ptb.de|1|Germany|PTB||
 |ptbtime3.ptb.de|1|Germany|PTB||
 |ptbtime4.ptb.de|1|Germany|PTB||
 |[www.jabber-germany.de](https://www.jabber-germany.de)|2|Germany|Jörg Morbitzer||
 |[www.masters-of-cloud.de](https://www.masters-of-cloud.de)|2|Germany|Jörg Morbitzer||
-|ntp.nanosrvr.cloud|1|Germany|Michael Byczkowski|IPv4 and IPv6|
+|ntp.nanosrvr.cloud|1|Germany|Michael Byczkowski|IPv4 & IPv6|
 ||
-|1.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 and IPv6|
-|2.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 and IPv6|
-|3.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 and IPv6|
-|4.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 and IPv6|
+|1.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 & IPv6|
+|2.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 & IPv6|
+|3.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 & IPv6|
+|4.nts.nothingtohide.nl|2|Netherlands|Nothing to hide|IPv4 & IPv6|
 |ntppool1.time.nl|1|Netherlands|[TimeNL](https://nts.time.nl)|Part of ntspool.time.nl|
 |ntppool2.time.nl|1|Netherlands|[TimeNL](https://nts.time.nl)|Part of ntspool.time.nl|
 |ntppool3.time.nl|1|Netherlands|[TimeNL](https://nts.time.nl)|Part of ntspool.time.nl|
@@ -120,55 +120,59 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[ntp03.maillink.ch](https://ntp03.maillink.ch)|1|Switzerland|Ueli Heuer||
 ||
 |ntp2.glypnod.com|2|UK|Hal Murray|London|
-|ntp1.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 and IPv6|
-|ntp2.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 and IPv6|
-|ntp0.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 and IPv6|
-|ntp1.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 and IPv6|
+|ntp1.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
+|ntp2.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
+|ntp0.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
+|ntp1.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 |ntp2.cam.ac.uk|2|UK|University of Cambridge, Department of Engineering|IPv4|
-|ntp3.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 and IPv6|
+|ntp3.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 ||
 |nts.amethyst.name|2|US|Naomi Persephone Amethyst (AS53546)|Raleigh, NC|
 |ntp1.glypnod.com|2|US|Hal Murray|San Francisco|
 |ohio.time.system76.com|2|US|System76||
 |oregon.time.system76.com|2|US|System76||
 |virginia.time.system76.com|2|US|System76||
+|quicktime.quickok.net|1|US|QuickOK|GNSS (Meinberg), IPv4 & IPv6|
 |[stratum1.time.cifelli.xyz](https://stratum1.time.cifelli.xyz)|1|US|Mike Cifelli||
 |[time-gps.globalentry.systems](https://time.globalentry.systems)|2|US|Global Entry Systems|Colorado. GPS/PPS stratum 1 upstream|
 |[time.cifelli.xyz](https://time.cifelli.xyz)|2|US|Mike Cifelli||
 |time.sshlab.net|2|US|Z&D|Pennsylvania, NIST/USNO upstream|
 |[time.txryan.com](https://time.txryan.com)|2|US|Tanner Ryan||
-|[ntp1.wiktel.com](https://ntp1.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 and IPv6|
-|[ntp2.wiktel.com](https://ntp2.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 and IPv6|
+|[ntp1.wiktel.com](https://ntp1.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
+|[ntp2.wiktel.com](https://ntp2.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
 
 The following servers are known to be virtualized and may be less accurate. YMMV.
 
 |Hostname|Stratum|Location|Owner|Notes|
 |---|:---:|---|---|---|
+|[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|2|All|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 & IPv6|
 |ntp.viarouge.net|2|France|Hubert Viarouge||
-|ntp1.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 and IPv6|
-|ntp10.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 and IPv6|
-|ntp11.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|TH2 Paris, IPv4 and IPv6|
-|ntp12.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lauterbourg, IPv4 and IPv6|
-|ntp14.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lyon, IPv4 and IPv6|
-|ntp15.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Valence, IPv4 and IPv6|
-|ntp16.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, IPv4 and IPv6|
-|ntp2.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 and IPv6|
-|ntp3.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 and IPv6|
-|ntp4.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 and IPv6|
-|ntp5.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 and IPv6|
-|ntp6.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 and IPv6|
-|ntp8.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 and IPv6|
-|ntp9.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 and IPv6|
-|time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 and IPv6|
-|[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 and IPv6|
-|[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 and IPv6|
+|ntp1.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|ntp10.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp11.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|TH2 Paris, IPv4 & IPv6|
+|ntp12.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lauterbourg, IPv4 & IPv6|
+|ntp14.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Lyon, IPv4 & IPv6|
+|ntp15.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Valence, IPv4 & IPv6|
+|ntp16.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Paris, IPv4 & IPv6|
+|ntp2.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|ntp3.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp4.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
+|ntp5.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp6.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp8.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA5, IPv4 & IPv6|
+|ntp9.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
+|[ntp.gnpk.zip](https://gnpk.zip/ntp)|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
+|time.mediaarchitectu.re|2|Germany|simontretter|IPv4 & IPv6|
+|time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 & IPv6|
+|[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 & IPv6|
+|[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 & IPv6|
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
-|beatquantum.com|2|UK|BeatQuantum|IPv4 and IPv6, Pure/Hybrid PQC NTS-KE|
-|[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|2|US|Jeff Geerling|St. Louis, IPv4 and IPv6|
-|[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 and IPv6|
+|beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
+|[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|2|US|Jeff Geerling|St. Louis, IPv4 & IPv6|
+|[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
 |[time.globalentry.systems](https://time.globalentry.systems)|2|US|Global Entry Systems|Chicago|
-|[time.xargs.org](https://time.xargs.org)|2|US|Michael Driscoll|IPv4 and IPv6|
+|[time.xargs.org](https://time.xargs.org)|2|US|Michael Driscoll|IPv4 & IPv6|
 
 ## Star History
 <a href="https://star-history.com/#jauderho/nts-servers&Timeline">
