@@ -145,6 +145,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 
 |Hostname|Stratum|Location|Owner|Notes|
 |---|:---:|---|---|---|
+|[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|2|All|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 and IPv6|
 |ntp.viarouge.net|2|France|Hubert Viarouge||
 |ntp1.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 and IPv6|
 |ntp10.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 and IPv6|
