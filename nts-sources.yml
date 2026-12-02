@@ -24,7 +24,7 @@ servers:
   stratum: 2
   location: All
   owner: '[Corvaglia Networks](https://corvaglianetworks.com)'
-  notes: Anycast, IPv4 and IPv6
+  notes: Anycast, IPv4 & IPv6
   vm: true
 
 - hostname: 1.ntp.ubuntu.com
@@ -107,21 +107,21 @@ servers:
   stratum: 1
   location: Canada
   owner: Manitoba Internet Exchange
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: '[time2.mbix.ca](https://time2.mbix.ca)'
   stratum: 1
   location: Canada
   owner: Manitoba Internet Exchange
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: '[time3.mbix.ca](https://time3.mbix.ca)'
   stratum: 1
   location: Canada
   owner: Manitoba Internet Exchange
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: '[time.web-clock.ca](https://time.web-clock.ca)'
@@ -160,7 +160,7 @@ servers:
   stratum: 1
   location: Czech Republic
   owner: Jiří Činčura
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntp.miuku.net
@@ -185,112 +185,112 @@ servers:
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA4, IPv4 and IPv6"
+  notes: "Equinix PA4, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp2.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA4, IPv4 and IPv6"
+  notes: "Equinix PA4, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp3.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA3, IPv4 and IPv6"
+  notes: "Equinix PA3, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp4.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA3, IPv4 and IPv6"
+  notes: "Equinix PA3, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp5.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA5, IPv4 and IPv6"
+  notes: "Equinix PA5, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp6.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA5, IPv4 and IPv6"
+  notes: "Equinix PA5, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp8.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA5, IPv4 and IPv6"
+  notes: "Equinix PA5, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp9.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA4, IPv4 and IPv6"
+  notes: "Equinix PA4, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp10.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Equinix PA3, IPv4 and IPv6"
+  notes: "Equinix PA3, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp11.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "TH2 Paris, IPv4 and IPv6"
+  notes: "TH2 Paris, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp12.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Lauterbourg, IPv4 and IPv6"
+  notes: "Lauterbourg, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp14.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Lyon, IPv4 and IPv6"
+  notes: "Lyon, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp15.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Valence, IPv4 and IPv6"
+  notes: "Valence, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp16.rdem-systems.com
   stratum: 2
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Paris, IPv4 and IPv6"
+  notes: "Paris, IPv4 & IPv6"
   vm: true
 
 - hostname: ntp-0-gps-hq.rdem-systems.com
   stratum: 1
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "GPS, IPv6 only (IPv4 via ntp-0-hq.rdem-systems.com)"
+  notes: "GPS, IPv6 (IPv4 via ntp-0-hq.rdem-systems.com)"
   vm: false
 
 - hostname: ntp-0-gnss-hq.rdem-systems.com
   stratum: 1
   location: France
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "GNSS (Galileo, GLONASS), IPv6 only (IPv4 via ntp-0-hq.rdem-systems.com)"
+  notes: "GNSS (Galileo, GLONASS), IPv6 (IPv4 via ntp-0-hq.rdem-systems.com)"
   vm: false
 
 - hostname: ntp3.fau.de
@@ -303,21 +303,21 @@ servers:
   stratum: 1
   location: Germany
   owner: FAU
-  notes: IPv6 only
+  notes: IPv6
   vm: false
 
 - hostname: ntp7.rdem-systems.com
   stratum: 2
   location: Germany
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Frankfurt area, IPv4 and IPv6"
+  notes: "Frankfurt area, IPv4 & IPv6"
   vm: false
 
 - hostname: ntp13.rdem-systems.com
   stratum: 2
   location: Germany
   owner: "[RDEM Systems](https://www.rdem-systems.com)"
-  notes: "Frankfurt area, IPv4 and IPv6"
+  notes: "Frankfurt area, IPv4 & IPv6"
   vm: false
 
 - hostname: ptbtime1.ptb.de
@@ -348,14 +348,14 @@ servers:
   stratum: 2
   location: Germany
   owner: simontretter
-  notes: "IPv4 and IPv6"
+  notes: "IPv4 & IPv6"
   vm: true
   
 - hostname: '[ntp.gnpk.zip](https://gnpk.zip/ntp)'
   stratum: 2
   location: Germany
   owner: Gavin Phratsachack
-  notes: "Dusseldorf, IPv4 and IPv6"
+  notes: "Dusseldorf, IPv4 & IPv6"
   vm: true
 
 - hostname: '[www.jabber-germany.de](https://www.jabber-germany.de)'
@@ -374,49 +374,49 @@ servers:
   stratum: 1
   location: Germany
   owner: Michael Byczkowski
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: time.tidepeers.org
   stratum: 4
   location: Hungary
   owner: tidepeers
-  notes: "Budapest, IPv4 and IPv6"
+  notes: "Budapest, IPv4 & IPv6"
   vm: true
 
 - hostname: '[ntp-jp.aki.sh](https://ntp-jp.aki.sh)'
   stratum: 2
   location: Japan
   owner: aki
-  notes: Osaka, IPv4 and IPv6
+  notes: Osaka, IPv4 & IPv6
   vm: true
 
 - hostname: 1.nts.nothingtohide.nl
   stratum: 2
   location: Netherlands
   owner: Nothing to hide
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: 2.nts.nothingtohide.nl
   stratum: 2
   location: Netherlands
   owner: Nothing to hide
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: 3.nts.nothingtohide.nl
   stratum: 2
   location: Netherlands
   owner: Nothing to hide
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: 4.nts.nothingtohide.nl
   stratum: 2
   location: Netherlands
   owner: Nothing to hide
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntppool1.time.nl
@@ -463,7 +463,7 @@ servers:
   stratum: 2
   location: Singapore
   owner: aki
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: true
 
 - hostname: '[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)'
@@ -608,7 +608,7 @@ servers:
   stratum: 2
   location: UK
   owner: BeatQuantum
-  notes: IPv4 and IPv6, Pure/Hybrid PQC NTS-KE
+  notes: IPv4 & IPv6, Pure/Hybrid PQC NTS-KE
   vm: true
 
 - hostname: ntp2.glypnod.com
@@ -622,28 +622,28 @@ servers:
   stratum: 1
   location: UK
   owner: Terry Burton
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntp2.dmz.terryburton.co.uk
   stratum: 1
   location: UK
   owner: Terry Burton
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntp0.cam.ac.uk
   stratum: 2
   location: UK
   owner: University of Cambridge, University Information Services (UIS)
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntp1.cam.ac.uk
   stratum: 2
   location: UK
   owner: University of Cambridge, University Information Services (UIS)
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: ntp2.cam.ac.uk
@@ -657,7 +657,7 @@ servers:
   stratum: 2
   location: UK
   owner: University of Cambridge, University Information Services (UIS)
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: nts.dogporkcow.com
@@ -678,7 +678,7 @@ servers:
   stratum: 2
   location: US
   owner: aki
-  notes: Phoenix, IPv4 and IPv6
+  notes: Phoenix, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.glypnod.com
@@ -710,7 +710,7 @@ servers:
   stratum: 1
   location: US
   owner: QuickOK
-  notes: GNSS (Meinberg), IPv4 and IPv6
+  notes: GNSS (Meinberg), IPv4 & IPv6
   vm: false
 
 - hostname: '[stratum1.time.cifelli.xyz](https://stratum1.time.cifelli.xyz)'
@@ -762,19 +762,19 @@ servers:
   stratum: 2
   location: US
   owner: Michael Driscoll
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: true
 
 - hostname: '[ntp1.wiktel.com](https://ntp1.wiktel.com)'
   stratum: 1
   location: US
   owner: Wikstrom Telephone Company
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
 
 - hostname: '[ntp2.wiktel.com](https://ntp2.wiktel.com)'
   stratum: 1
   location: US
   owner: Wikstrom Telephone Company
-  notes: IPv4 and IPv6
+  notes: IPv4 & IPv6
   vm: false
