@@ -79,6 +79,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |ptbtime2.ptb.de|1|Germany|PTB||
 |ptbtime3.ptb.de|1|Germany|PTB||
 |ptbtime4.ptb.de|1|Germany|PTB||
+|s2p.de|2|Germany|Stephan Pietzko|IPv4 & IPv6, [monitored list](https://sysadmin.wiki/Sysadmin/NtS)|
 |[www.jabber-germany.de](https://www.jabber-germany.de)|2|Germany|Jörg Morbitzer||
 |[www.masters-of-cloud.de](https://www.masters-of-cloud.de)|2|Germany|Jörg Morbitzer||
 |ntp.nanosrvr.cloud|1|Germany|Michael Byczkowski|IPv4 & IPv6|
