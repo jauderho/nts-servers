@@ -95,7 +95,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 ||
 |[0.ntp.bksp.in](https://0.ntp.bksp.in)|2|Russia|[B4CKSP4CE](https://bksp.in)||
 ||
-|[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)|3|Singapore|Sanjeev Gupta||
+|[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)|1|Singapore|Sanjeev Gupta|GPS/PPS, IPv4 & IPv6|
 ||
 |ntp.movi2.net|1|Spain|Víctor Soriano|GPS/PPS, IPv4|
 ||
@@ -166,6 +166,8 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 & IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 & IPv6|
 |[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 & IPv6|
+|ssh-dev.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
+|ssh.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|

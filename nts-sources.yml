@@ -466,10 +466,25 @@ servers:
   notes: IPv4 & IPv6
   vm: true
 
-- hostname: '[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)'
-  stratum: 3
+- hostname: ssh-dev.connect.biz
+  stratum: 2
   location: Singapore
   owner: Sanjeev Gupta
+  notes: IPv4
+  vm: true
+
+- hostname: ssh.connect.biz
+  stratum: 2
+  location: Singapore
+  owner: Sanjeev Gupta
+  notes: IPv4
+  vm: true
+
+- hostname: '[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)'
+  stratum: 1
+  location: Singapore
+  owner: Sanjeev Gupta
+  notes: GPS/PPS, IPv4 & IPv6
   vm: false
 
 - hostname: ntp.movi2.net

@@ -487,6 +487,14 @@ address = "ntp-sg.aki.sh"
 
 [[source]]
 mode = "nts"
+address = "ssh-dev.connect.biz"
+
+[[source]]
+mode = "nts"
+address = "ssh.connect.biz"
+
+[[source]]
+mode = "nts"
 address = "solarium.stellata.ch"
 
 [[source]]
