@@ -348,7 +348,7 @@ servers:
   stratum: 2
   location: Germany
   owner: Stephan Pietzko
-  notes: "IPv4 & IPv6, [monitored list](https://sysadmin.wiki/Sysadmin/NtS)"
+  notes: "IPv4 & IPv6"
   vm: false
 
 - hostname: time.mediaarchitectu.re
