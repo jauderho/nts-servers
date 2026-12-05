@@ -173,6 +173,10 @@ address = "ptbtime4.ptb.de"
 
 [[source]]
 mode = "nts"
+address = "s2p.de"
+
+[[source]]
+mode = "nts"
 address = "www.jabber-germany.de"
 
 [[source]]

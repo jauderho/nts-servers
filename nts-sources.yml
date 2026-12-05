@@ -344,6 +344,13 @@ servers:
   owner: PTB
   vm: false
 
+- hostname: s2p.de
+  stratum: 2
+  location: Germany
+  owner: Stephan Pietzko
+  notes: "IPv4 & IPv6"
+  vm: false
+
 - hostname: time.mediaarchitectu.re
   stratum: 2
   location: Germany
