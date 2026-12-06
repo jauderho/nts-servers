@@ -800,3 +800,10 @@ servers:
   owner: Wikstrom Telephone Company
   notes: IPv4 & IPv6
   vm: false
+
+- hostname: '[time.internetuniverse.org](https://time.internetuniverse.org)'
+  stratum: 3
+  location: US
+  owner: Internet Universe
+  notes: Dallas, IPv4
+  vm: false
