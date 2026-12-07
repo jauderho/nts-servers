@@ -54,7 +54,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[time1.mbix.ca](https://time1.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
 |[time2.mbix.ca](https://time2.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
 |[time3.mbix.ca](https://time3.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
-|[time.web-clock.ca](https://time.web-clock.ca)|1|Canada|Community||
+|[time.web-clock.ca](https://time.web-clock.ca)|1|Canada|Community|Ottawa. IPv4 & IPv6|
 ||
 |ntp.neu.edu.cn|1|China|[Northeastern University](https://www.neu.edu.cn)||
 |ntp1.neu.edu.cn|1|China|[Northeastern University](https://www.neu.edu.cn)||
