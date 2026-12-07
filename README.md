@@ -141,7 +141,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[time.txryan.com](https://time.txryan.com)|2|US|Tanner Ryan||
 |[ntp1.wiktel.com](https://ntp1.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
 |[ntp2.wiktel.com](https://ntp2.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
-|[time.internetuniverse.org](https://time.internetuniverse.org)|3|US|Internet Universe|Dallas, IPv4|
+|[time.internetuniverse.org](https://time.internetuniverse.org)|2|US|Internet Universe|Dallas, IPv4 & IPv6|
 
 The following servers are known to be virtualized and may be less accurate. YMMV.
 
