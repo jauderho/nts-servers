@@ -128,6 +128,7 @@ servers:
   stratum: 1
   location: Canada
   owner: Community
+  notes: Ottawa. IPv4 & IPv6
   vm: false
 
 - hostname: ntp.neu.edu.cn
