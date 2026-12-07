@@ -403,6 +403,10 @@ address = "ntp1.wiktel.com"
 mode = "nts"
 address = "ntp2.wiktel.com"
 
+[[source]]
+mode = "nts"
+address = "time.internetuniverse.org"
+
 
 # Known VM servers (may be less accurate)
 [[source]]
