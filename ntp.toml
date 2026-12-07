@@ -173,6 +173,10 @@ address = "ptbtime4.ptb.de"
 
 [[source]]
 mode = "nts"
+address = "s2p.de"
+
+[[source]]
+mode = "nts"
 address = "www.jabber-germany.de"
 
 [[source]]
@@ -399,8 +403,16 @@ address = "ntp1.wiktel.com"
 mode = "nts"
 address = "ntp2.wiktel.com"
 
+[[source]]
+mode = "nts"
+address = "time.internetuniverse.org"
+
 
 # Known VM servers (may be less accurate)
+[[source]]
+mode = "nts"
+address = "time.corvaglianetworks.com"
+
 [[source]]
 mode = "nts"
 address = "ntp.viarouge.net"
@@ -480,6 +492,14 @@ address = "ntp-jp.aki.sh"
 [[source]]
 mode = "nts"
 address = "ntp-sg.aki.sh"
+
+[[source]]
+mode = "nts"
+address = "ssh-dev.connect.biz"
+
+[[source]]
+mode = "nts"
+address = "ssh.connect.biz"
 
 [[source]]
 mode = "nts"
