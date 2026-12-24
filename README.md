@@ -120,6 +120,8 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[ntp02.maillink.ch](https://ntp02.maillink.ch)|1|Switzerland|Ueli Heuer||
 |[ntp03.maillink.ch](https://ntp03.maillink.ch)|1|Switzerland|Ueli Heuer||
 ||
+|[ntp.alastyr.com](https://ntp.alastyr.com)|1|Turkey|[Alastyr](https://www.alastyr.com)|Izmir, GPS/PPS, IPv4 & IPv6|
+||
 |ntp2.glypnod.com|2|UK|Hal Murray|London|
 |ntp1.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
 |ntp2.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
