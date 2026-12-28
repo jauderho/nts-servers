@@ -808,3 +808,10 @@ servers:
   owner: Internet Universe
   notes: Dallas, IPv4 & IPv6
   vm: false
+
+- hostname: '[gingy.pavu.org](https://pavu.org/ntp/)'
+  stratum: 2
+  location: US
+  owner: '[Pavu Labs](https://pavu.org)'
+  notes: Silicon Valley, IPv4
+  vm: true

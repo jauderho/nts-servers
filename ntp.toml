@@ -511,6 +511,10 @@ address = "beatquantum.com"
 
 [[source]]
 mode = "nts"
+address = "gingy.pavu.org"
+
+[[source]]
+mode = "nts"
 address = "ntp-us.aki.sh"
 
 [[source]]
