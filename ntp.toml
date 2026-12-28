@@ -335,6 +335,10 @@ address = "ntp2.dmz.terryburton.co.uk"
 
 [[source]]
 mode = "nts"
+address = "ntp.as212683.net"
+
+[[source]]
+mode = "nts"
 address = "ntp0.cam.ac.uk"
 
 [[source]]
