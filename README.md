@@ -165,6 +165,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp9.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
 |[ntp.gnpk.zip](https://gnpk.zip/ntp)|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
 |time.mediaarchitectu.re|2|Germany|simontretter|IPv4 & IPv6|
+|[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)|2|Hong Kong|SheepLab|IPv4 & IPv6, non-leap-smeared|
 |time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 & IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 & IPv6|
 |[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 & IPv6|
@@ -173,6 +174,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
+|[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|2|US|SheepLab|Dallas, TX, IPv4 & IPv6, non-leap-smeared|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
 |[time.globalentry.systems](https://time.globalentry.systems)|2|US|Global Entry Systems|Chicago|
 |[time.xargs.org](https://time.xargs.org)|2|US|Michael Driscoll|IPv4 & IPv6|
