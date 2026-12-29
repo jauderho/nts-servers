@@ -415,6 +415,10 @@ address = "time.corvaglianetworks.com"
 
 [[source]]
 mode = "nts"
+address = "ntp.gwadar.cn"
+
+[[source]]
+mode = "nts"
 address = "ntp.viarouge.net"
 
 [[source]]

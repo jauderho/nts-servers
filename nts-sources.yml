@@ -131,6 +131,13 @@ servers:
   notes: Ottawa. IPv4 & IPv6
   vm: false
 
+- hostname: ntp.gwadar.cn
+  stratum: 2
+  location: China
+  owner: '[Pavu Labs](https://pavu.org)'
+  notes: Beijing (GeoDNS), IPv4
+  vm: true
+
 - hostname: ntp.neu.edu.cn
   stratum: 1
   location: China
