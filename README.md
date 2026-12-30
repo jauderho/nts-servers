@@ -177,6 +177,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
 |[gingy.pavu.org](https://pavu.org/ntp/)|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
+|[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|2|US|Jeff Geerling|St. Louis, IPv4 & IPv6|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
 |[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|2|US|SheepLab|Dallas, IPv4 & IPv6|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
