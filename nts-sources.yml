@@ -385,6 +385,13 @@ servers:
   notes: IPv4 & IPv6
   vm: false
 
+- hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
+  stratum: 3
+  location: Hong Kong
+  owner: SheepLab
+  notes: IPv4 & IPv6
+  vm: true
+
 - hostname: time.tidepeers.org
   stratum: 4
   location: Hungary
@@ -715,6 +722,13 @@ servers:
   location: US
   owner: aki
   notes: Phoenix, IPv4 & IPv6
+  vm: true
+
+- hostname: '[ntp-us.bitecart.net](https://sheeplab.bitecart.net)'
+  stratum: 2
+  location: US
+  owner: SheepLab
+  notes: Dallas, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.glypnod.com

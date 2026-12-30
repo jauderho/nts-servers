@@ -493,6 +493,10 @@ address = "time.mediaarchitectu.re"
 
 [[source]]
 mode = "nts"
+address = "ntp-hk.bitecart.net"
+
+[[source]]
+mode = "nts"
 address = "time.tidepeers.org"
 
 [[source]]
@@ -526,6 +530,10 @@ address = "gingy.pavu.org"
 [[source]]
 mode = "nts"
 address = "ntp-us.aki.sh"
+
+[[source]]
+mode = "nts"
+address = "ntp-us.bitecart.net"
 
 [[source]]
 mode = "nts"
