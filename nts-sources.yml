@@ -128,6 +128,7 @@ servers:
   stratum: 1
   location: Canada
   owner: Community
+  notes: Ottawa. IPv4 & IPv6
   vm: false
 
 - hostname: ntp.neu.edu.cn
@@ -344,6 +345,13 @@ servers:
   owner: PTB
   vm: false
 
+- hostname: s2p.de
+  stratum: 2
+  location: Germany
+  owner: Stephan Pietzko
+  notes: "IPv4 & IPv6"
+  vm: false
+
 - hostname: time.mediaarchitectu.re
   stratum: 2
   location: Germany
@@ -376,6 +384,13 @@ servers:
   owner: Michael Byczkowski
   notes: IPv4 & IPv6
   vm: false
+
+- hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
+  stratum: 3
+  location: Hong Kong
+  owner: SheepLab
+  notes: IPv4 & IPv6
+  vm: true
 
 - hostname: time.tidepeers.org
   stratum: 4
@@ -466,10 +481,25 @@ servers:
   notes: IPv4 & IPv6
   vm: true
 
-- hostname: '[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)'
-  stratum: 3
+- hostname: ssh-dev.connect.biz
+  stratum: 2
   location: Singapore
   owner: Sanjeev Gupta
+  notes: IPv4
+  vm: true
+
+- hostname: ssh.connect.biz
+  stratum: 2
+  location: Singapore
+  owner: Sanjeev Gupta
+  notes: IPv4
+  vm: true
+
+- hostname: '[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)'
+  stratum: 1
+  location: Singapore
+  owner: Sanjeev Gupta
+  notes: GPS/PPS, IPv4 & IPv6
   vm: false
 
 - hostname: ntp.movi2.net
@@ -604,6 +634,13 @@ servers:
   owner: stellata.ch
   vm: true
 
+- hostname: '[ntp.alastyr.com](https://ntp.alastyr.com)'
+  stratum: 1
+  location: Turkey
+  owner: '[Alastyr](https://www.alastyr.com)'
+  notes: Izmir, GPS/PPS, IPv4 & IPv6
+  vm: false
+
 - hostname: beatquantum.com
   stratum: 2
   location: UK
@@ -630,6 +667,12 @@ servers:
   location: UK
   owner: Terry Burton
   notes: IPv4 & IPv6
+  vm: false
+
+- hostname: ntp.as212683.net
+  stratum: 1
+  location: UK
+  owner: Olilo UK & Ireland
   vm: false
 
 - hostname: ntp0.cam.ac.uk
@@ -679,6 +722,13 @@ servers:
   location: US
   owner: aki
   notes: Phoenix, IPv4 & IPv6
+  vm: true
+
+- hostname: '[ntp-us.bitecart.net](https://sheeplab.bitecart.net)'
+  stratum: 2
+  location: US
+  owner: SheepLab
+  notes: Dallas, IPv4 & IPv6
   vm: true
 
 - hostname: ntp1.glypnod.com
@@ -785,3 +835,17 @@ servers:
   owner: Wikstrom Telephone Company
   notes: IPv4 & IPv6
   vm: false
+
+- hostname: '[time.internetuniverse.org](https://time.internetuniverse.org)'
+  stratum: 2
+  location: US
+  owner: Internet Universe
+  notes: Dallas, IPv4 & IPv6
+  vm: false
+
+- hostname: '[gingy.pavu.org](https://pavu.org/ntp/)'
+  stratum: 2
+  location: US
+  owner: '[Pavu Labs](https://pavu.org)'
+  notes: Silicon Valley, IPv4
+  vm: true

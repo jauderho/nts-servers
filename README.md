@@ -54,7 +54,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[time1.mbix.ca](https://time1.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
 |[time2.mbix.ca](https://time2.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
 |[time3.mbix.ca](https://time3.mbix.ca)|1|Canada|Manitoba Internet Exchange|IPv4 & IPv6|
-|[time.web-clock.ca](https://time.web-clock.ca)|1|Canada|Community||
+|[time.web-clock.ca](https://time.web-clock.ca)|1|Canada|Community|Ottawa. IPv4 & IPv6|
 ||
 |ntp.neu.edu.cn|1|China|[Northeastern University](https://www.neu.edu.cn)||
 |ntp1.neu.edu.cn|1|China|[Northeastern University](https://www.neu.edu.cn)||
@@ -79,6 +79,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |ptbtime2.ptb.de|1|Germany|PTB||
 |ptbtime3.ptb.de|1|Germany|PTB||
 |ptbtime4.ptb.de|1|Germany|PTB||
+|s2p.de|2|Germany|Stephan Pietzko|IPv4 & IPv6|
 |[www.jabber-germany.de](https://www.jabber-germany.de)|2|Germany|Jörg Morbitzer||
 |[www.masters-of-cloud.de](https://www.masters-of-cloud.de)|2|Germany|Jörg Morbitzer||
 |ntp.nanosrvr.cloud|1|Germany|Michael Byczkowski|IPv4 & IPv6|
@@ -95,7 +96,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 ||
 |[0.ntp.bksp.in](https://0.ntp.bksp.in)|2|Russia|[B4CKSP4CE](https://bksp.in)||
 ||
-|[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)|3|Singapore|Sanjeev Gupta||
+|[ntpmon.dcs1.biz](https://ntpmon.dcs1.biz)|1|Singapore|Sanjeev Gupta|GPS/PPS, IPv4 & IPv6|
 ||
 |ntp.movi2.net|1|Spain|Víctor Soriano|GPS/PPS, IPv4|
 ||
@@ -119,9 +120,12 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[ntp02.maillink.ch](https://ntp02.maillink.ch)|1|Switzerland|Ueli Heuer||
 |[ntp03.maillink.ch](https://ntp03.maillink.ch)|1|Switzerland|Ueli Heuer||
 ||
+|[ntp.alastyr.com](https://ntp.alastyr.com)|1|Turkey|[Alastyr](https://www.alastyr.com)|Izmir, GPS/PPS, IPv4 & IPv6|
+||
 |ntp2.glypnod.com|2|UK|Hal Murray|London|
 |ntp1.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
 |ntp2.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
+|ntp.as212683.net|1|UK|Olilo UK & Ireland||
 |ntp0.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 |ntp1.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 |ntp2.cam.ac.uk|2|UK|University of Cambridge, Department of Engineering|IPv4|
@@ -140,6 +144,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[time.txryan.com](https://time.txryan.com)|2|US|Tanner Ryan||
 |[ntp1.wiktel.com](https://ntp1.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
 |[ntp2.wiktel.com](https://ntp2.wiktel.com)|1|US|Wikstrom Telephone Company|IPv4 & IPv6|
+|[time.internetuniverse.org](https://time.internetuniverse.org)|2|US|Internet Universe|Dallas, IPv4 & IPv6|
 
 The following servers are known to be virtualized and may be less accurate. YMMV.
 
@@ -163,13 +168,18 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp9.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
 |[ntp.gnpk.zip](https://gnpk.zip/ntp)|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
 |time.mediaarchitectu.re|2|Germany|simontretter|IPv4 & IPv6|
+|[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)|3|Hong Kong|SheepLab|IPv4 & IPv6|
 |time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 & IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 & IPv6|
 |[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 & IPv6|
+|ssh-dev.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
+|ssh.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
+|[gingy.pavu.org](https://pavu.org/ntp/)|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
 |[ntp-01.jeffgeerling.com](https://time.jeffgeerling.com)|2|US|Jeff Geerling|St. Louis, IPv4 & IPv6|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
+|[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|2|US|SheepLab|Dallas, IPv4 & IPv6|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
 |[time.globalentry.systems](https://time.globalentry.systems)|2|US|Global Entry Systems|Chicago|
 |[time.xargs.org](https://time.xargs.org)|2|US|Michael Driscoll|IPv4 & IPv6|

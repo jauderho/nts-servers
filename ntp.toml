@@ -173,6 +173,10 @@ address = "ptbtime4.ptb.de"
 
 [[source]]
 mode = "nts"
+address = "s2p.de"
+
+[[source]]
+mode = "nts"
 address = "www.jabber-germany.de"
 
 [[source]]
@@ -316,6 +320,12 @@ mode = "nts"
 address = "ntp03.maillink.ch"
 
 
+# Turkey
+[[source]]
+mode = "nts"
+address = "ntp.alastyr.com"
+
+
 # UK
 [[source]]
 mode = "nts"
@@ -328,6 +338,10 @@ address = "ntp1.dmz.terryburton.co.uk"
 [[source]]
 mode = "nts"
 address = "ntp2.dmz.terryburton.co.uk"
+
+[[source]]
+mode = "nts"
+address = "ntp.as212683.net"
 
 [[source]]
 mode = "nts"
@@ -398,6 +412,10 @@ address = "ntp1.wiktel.com"
 [[source]]
 mode = "nts"
 address = "ntp2.wiktel.com"
+
+[[source]]
+mode = "nts"
+address = "time.internetuniverse.org"
 
 
 # Known VM servers (may be less accurate)
@@ -475,6 +493,10 @@ address = "time.mediaarchitectu.re"
 
 [[source]]
 mode = "nts"
+address = "ntp-hk.bitecart.net"
+
+[[source]]
+mode = "nts"
 address = "time.tidepeers.org"
 
 [[source]]
@@ -487,6 +509,14 @@ address = "ntp-sg.aki.sh"
 
 [[source]]
 mode = "nts"
+address = "ssh-dev.connect.biz"
+
+[[source]]
+mode = "nts"
+address = "ssh.connect.biz"
+
+[[source]]
+mode = "nts"
 address = "solarium.stellata.ch"
 
 [[source]]
@@ -495,11 +525,19 @@ address = "beatquantum.com"
 
 [[source]]
 mode = "nts"
+address = "gingy.pavu.org"
+
+[[source]]
+mode = "nts"
 address = "ntp-01.jeffgeerling.com"
 
 [[source]]
 mode = "nts"
 address = "ntp-us.aki.sh"
+
+[[source]]
+mode = "nts"
+address = "ntp-us.bitecart.net"
 
 [[source]]
 mode = "nts"
