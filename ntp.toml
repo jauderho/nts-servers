@@ -320,6 +320,12 @@ mode = "nts"
 address = "ntp03.maillink.ch"
 
 
+# Turkey
+[[source]]
+mode = "nts"
+address = "ntp.alastyr.com"
+
+
 # UK
 [[source]]
 mode = "nts"
@@ -332,6 +338,10 @@ address = "ntp1.dmz.terryburton.co.uk"
 [[source]]
 mode = "nts"
 address = "ntp2.dmz.terryburton.co.uk"
+
+[[source]]
+mode = "nts"
+address = "ntp.as212683.net"
 
 [[source]]
 mode = "nts"
@@ -512,6 +522,10 @@ address = "solarium.stellata.ch"
 [[source]]
 mode = "nts"
 address = "beatquantum.com"
+
+[[source]]
+mode = "nts"
+address = "gingy.pavu.org"
 
 [[source]]
 mode = "nts"

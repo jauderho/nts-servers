@@ -120,9 +120,12 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |[ntp02.maillink.ch](https://ntp02.maillink.ch)|1|Switzerland|Ueli Heuer||
 |[ntp03.maillink.ch](https://ntp03.maillink.ch)|1|Switzerland|Ueli Heuer||
 ||
+|[ntp.alastyr.com](https://ntp.alastyr.com)|1|Turkey|[Alastyr](https://www.alastyr.com)|Izmir, GPS/PPS, IPv4 & IPv6|
+||
 |ntp2.glypnod.com|2|UK|Hal Murray|London|
 |ntp1.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
 |ntp2.dmz.terryburton.co.uk|1|UK|Terry Burton|IPv4 & IPv6|
+|ntp.as212683.net|1|UK|Olilo UK & Ireland||
 |ntp0.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 |ntp1.cam.ac.uk|2|UK|University of Cambridge, University Information Services (UIS)|IPv4 & IPv6|
 |ntp2.cam.ac.uk|2|UK|University of Cambridge, Department of Engineering|IPv4|
@@ -173,6 +176,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ssh.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
+|[gingy.pavu.org](https://pavu.org/ntp/)|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
 |[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|2|US|SheepLab|Dallas, TX, IPv4 & IPv6, non-leap-smeared|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
