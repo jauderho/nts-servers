@@ -320,6 +320,12 @@ mode = "nts"
 address = "ntp03.maillink.ch"
 
 
+# Turkey
+[[source]]
+mode = "nts"
+address = "ntp.alastyr.com"
+
+
 # UK
 [[source]]
 mode = "nts"

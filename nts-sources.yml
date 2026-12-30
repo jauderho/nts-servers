@@ -627,6 +627,13 @@ servers:
   owner: stellata.ch
   vm: true
 
+- hostname: '[ntp.alastyr.com](https://ntp.alastyr.com)'
+  stratum: 1
+  location: Turkey
+  owner: '[Alastyr](https://www.alastyr.com)'
+  notes: Izmir, GPS/PPS, IPv4 & IPv6
+  vm: false
+
 - hostname: beatquantum.com
   stratum: 2
   location: UK
