@@ -662,6 +662,12 @@ servers:
   notes: IPv4 & IPv6
   vm: false
 
+- hostname: ntp.as212683.net
+  stratum: 1
+  location: UK
+  owner: Olilo UK & Ireland
+  vm: false
+
 - hostname: ntp0.cam.ac.uk
   stratum: 2
   location: UK
